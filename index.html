@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SantidadeBR – Fé e Inspiração no Brasil</title>
+    <meta name="description" content="Conheça a história dos santos, beatos, servos de Deus e veneráveis do Brasil. Uma jornada de fé e inspiração.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://www.youtube.com">
+</head>
+
+<body class="antialiased text-gray-800 bg-gray-50 flex flex-col min-h-screen">
+
+    <header class="sticky top-0 z-50 bg-white shadow-md" role="banner">
+        <a href="https://www.youtube.com/watch?v=IX80m13N3HU" 
+           target="_blank" rel="noopener noreferrer" 
+           class="block bg-indigo-600 text-white py-2 text-center text-sm font-medium hover:bg-indigo-700 transition-colors">
+            Santidade BR: Histórias de Fé que Inspiram o Brasil
+        </a>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#home" class="flex items-center gap-3 group">
+                        <img src="./Imagens/brasao.png" alt="Brasão SantidadeBR" class="h-16 w-auto transition-transform duration-300 group-hover:scale-105">
+                        <span class="text-2xl font-black tracking-tighter text-indigo-700">SantidadeBR</span>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex items-center space-x-6" aria-label="Navegação principal">
+                    <a href="#home" class="text-sm font-semibold text-gray-600 hover:text-indigo-600 transition">Início</a>
+                    <a href="#santos" class="text-sm font-semibold text-gray-600 hover:text-indigo-600 transition">Santos</a>
+                    <a href="#beatos" class="text-sm font-semibold text-gray-600 hover:text-indigo-600 transition">Beatos</a>
+                    <a href="#servos" class="text-sm font-semibold text-gray-600 hover:text-indigo-600 transition text-nowrap">Servos de Deus</a>
+                    <a href="#veneraveis" class="text-sm font-semibold text-gray-600 hover:text-indigo-600 transition">Veneráveis</a>
+                    
+                    <div class="relative ml-4">
+                        <input type="text" id="search-input" placeholder="Buscar..." 
+                               class="bg-gray-100 text-sm border-none rounded-full py-2 pl-10 pr-4 w-40 focus:w-60 focus:ring-2 focus:ring-indigo-500 transition-all duration-300 outline-none">
+                        <div class="absolute left-3 top-2.5 text-gray-400">
+                            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </nav>
+
+                <div class="md:hidden">
+                    <button type="button" id="mobile-menu-button" aria-label="Abrir Menu" class="p-2 rounded-lg text-gray-500 hover:bg-indigo-50 transition">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <nav class="hidden md:hidden bg-white border-t border-gray-100 shadow-xl" id="mobile-menu">
+            <div class="px-4 pt-2 pb-6 space-y-2 text-center">
+                <a href="#home" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50">Início</a>
+                <a href="#santos" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50">Santos</a>
+                <a href="#beatos" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50">Beatos</a>
+                <a href="#servos" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50">Servos de Deus</a>
+                <a href="#veneraveis" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50">Veneráveis</a>
+                <a href="#cookies" class="block px-4 py-3 rounded-lg text-base font-medium hover:bg-indigo-50 text-indigo-600">Privacidade</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="app-content" class="flex-grow"></main>
+
+    <footer class="bg-gray-900 text-gray-300 py-10">
+        <div class="container mx-auto px-4 text-center">
+            <nav class="flex flex-wrap justify-center gap-6 mb-8">
+                <a href="sobre.html" class="hover:text-white transition-colors">Sobre</a>
+                <a href="parceiros.html" class="hover:text-white transition-colors">Parceiros</a>
+                <a href="contatos.html" class="hover:text-white transition-colors">Contato</a>
+            </nav>
+            <p class="text-sm text-gray-400 border-t border-gray-800 pt-8">
+                &copy; 2026 <strong>SantidadeBR</strong>. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <div id="cookie-banner" class="hidden fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 shadow-[0_-5px_20px_rgba(0,0,0,0.1)] z-[100] py-5">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-left flex-1">
+                <h4 class="text-gray-800 font-bold text-base mb-1">Política de Privacidade e Cookies:</h4>
+                <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+                    Usamos cookies para fornecer uma experiência mais dinâmica. Ao clicar em “Aceitar todos”, você concorda com o uso. 
+                    <a href="termos.html" class="text-indigo-600 underline font-medium">Leia mais</a>
+                </p>
+            </div>
+            <div class="flex items-center gap-4 shrink-0">
+                <button type="button" class="text-gray-500 text-xs font-semibold underline">Configurações</button>
+                <button id="accept-cookies" type="button" class="px-6 py-2 bg-[#0077b6] text-white font-bold rounded hover:bg-[#005f91] transition uppercase text-xs">
+                    Aceitar todos
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js" defer></script>
+    <script src="router.js" defer></script>
+    <script src="app.js" defer></script>
+</body>
+</html>
